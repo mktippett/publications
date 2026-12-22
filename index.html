@@ -1,49 +1,81 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+<meta charset="UTF-8">
 <title>Michael K. Tippett publications</title>
-	<style type="text/css">
-	li {
-		font-family: Georgia, "Times New Roman", Times, serif;
-		margin-bottom: 5px;
+	<style>
+	body {
+		font: 17px/1.45 Georgia, "Times New Roman", Times, serif;
+		color: #111;
+		background: #fff;
+		max-width: 46rem;
+		margin: 2.5rem auto 4rem;
+		padding: 0 1.25rem;
+		overflow-wrap: break-word;
+	}
+	header { margin-bottom: 2rem; }
+	h1, header p { display: inline; font-size: inherit; font-weight: normal; }
+	h2 { font-size: 1rem; font-style: italic; font-weight: normal; margin: 0 0 1rem; }
+
+	/* Header and entries share one left edge; the margin holds the year, then the entry number */
+	header, h2 { margin-left: 6.5rem; }
+	ol { margin: 0; padding-left: 6.5rem; }
+	li { position: relative; margin-bottom: 0.6rem; }
+	li::marker { color: #666; font-size: 0.8em; }
+
+	/* data-year goes on the first (newest) entry of each year only */
+	li[data-year]:not(:first-child) { margin-top: 1.8rem; }
+	li[data-year]::before {
+		content: attr(data-year);
+		position: absolute;
+		left: -6.5rem;
+		font-weight: bold;
+	}
+
+	a { color: inherit; text-decoration: underline; text-decoration-color: #767676; text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
+	a:visited { color: #555; }
+	a:hover, a:focus { color: #1a4f8b; text-decoration-color: currentColor; }
+
+	/* Phones: the year sits above its first entry */
+	@media (max-width: 40rem) {
+		body { margin-top: 1.25rem; padding: 0 1rem; }
+		header, h2 { margin-left: 0; }
+		ol { padding-left: 2.4rem; }
+		li[data-year], li[data-year]:not(:first-child) { margin-top: 3rem; }
+		li[data-year]::before { left: -2.4rem; top: -1.75rem; }
+	}
+
+	@media print {
+		body { font-size: 10pt; max-width: none; margin: 0; padding: 0; }
+		li { break-inside: avoid; }
 	}
 	</style>
-<meta charset="UTF-8">
-<meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 
 <body>
 
-<h3>Publications</h3>
+<header>
+<h1>Michael K. Tippett,</h1>
+<p>Department of Applied Physics and Applied Mathematics, Columbia University.
+<a href="https://scholar.google.com/citations?user=inYyDE4AAAAJ&amp;hl=en">Google Scholar</a>.</p>
+</header>
 
-<h4>Preprint</h4>
+<h2>Publications</h2>
 
-<ul>
-<li>C. Aitken, M. K. Tippett, P. Hassanzadeh, K. Kowal, R. Mbuvha, J. H. Marsham, S. Nath, O. Ndiaye, D. J. Parker, C. M Wainwright, M. Kremer, and W. R. Boos, 2026: <a href="https://arxiv.org/abs/2610.00782">Can we create a 'race to the top' for weather forecasts to inform smallholder farmer decisions?</a>. Preprint.
-</li>
+<ol reversed>
+<li data-year="2027">M. L. L’Heureux and M. K. Tippett, 2027: <a href="https://doi.org/10.1175/JCLI-D-26-0160.1">Interpretable relations between tropical sea surface temperature and US precipitation in winter season forecasts</a>. <i>J. Climate</i>, <b>40</b>, 233–247.</li>
 
-</ul>
+<li data-year="2026">C. Aitken, M. K. Tippett, P. Hassanzadeh, K. Kowal, R. Mbuvha, J. H. Marsham, S. Nath, O. Ndiaye, D. J. Parker, C. M. Wainwright, M. Kremer, and W. R. Boos, 2026: <a href="https://arxiv.org/abs/2610.00782">Can we create a ‘race to the top’ for weather forecasts to inform smallholder farmer decisions?</a> Preprint.</li>
 
-<h4>Submitted</h4>
-
-<ul>
-
-
-</ul>
-
-<h4>Published</h4>
-
-<ol>
 <li>M. K. Tippett, E. J. Becker, M. L. L’Heureux, and S. H. Lee, 2026: <a href="https://doi.org/10.1175/JAMC-D-26-0206.1">ENSO, weather regimes, and U.S. heating degree days</a>. accepted <i>J. Appl. Meteor. Climatol.</i></li>
 
 <li>M. K. Tippett and E. J. Becker, 2026: <a href="https://doi.org/10.1029/2026GL127265">The relation of ENSO with global surface temperature</a>. accepted <i>Geophys. Res. Lett.</i></li>
 
-<li>K. S. S. S. Srujan, C. Lee, J. L. García-Franco, S. J. Camargo, M. K. Tippett, Y. Lim, and D. Kim, 2026: <a href="https://doi.org/10.1175/WAF-D-26-0150.1">Tropical Cyclone Representation and Forecast Skill in GEOS-S2S-3</a>. <i>Wea. Forecasting</i>, e260150.</li>
+<li>K. S. S. S. Srujan, C. Lee, J. L. García-Franco, S. J. Camargo, M. K. Tippett, Y. Lim, and D. Kim, 2026: <a href="https://doi.org/10.1175/WAF-D-26-0150.1">Tropical cyclone representation and forecast skill in GEOS-S2S-3</a>. <i>Wea. Forecasting</i>, e260150.</li>
 
-<li>T. DelSole,  M. W. Buckley, and M. K. Tippett, 2026: <a href="https://doi.org/10.1175/JCLI-D-26-0225.1">Detecting Month-Dependent Predictability with Periodic Autoregressive Models: Reemergence and Predictability Barrier</a>. <i>J. Climate</i>, <b>39</b>, 7129–7154.</li>
-
-<li>M. L. L’Heureux and M. K. Tippett, 2027: <a href="https://doi.org/10.1175/JCLI-D-26-0160.1">Interpretable relations between tropical sea surface temperature and US precipitation in winter season forecasts</a>. <i>J. Climate</i>, <b>40</b>, 233–247.</li>
+<li>T. DelSole, M. W. Buckley, and M. K. Tippett, 2026: <a href="https://doi.org/10.1175/JCLI-D-26-0225.1">Detecting month-dependent predictability with periodic autoregressive models: Reemergence and predictability barriers</a>. <i>J. Climate</i>, <b>39</b>, 7129–7154.</li>
 
 <li>R. Lele, A. H. Sobel, C.-Y. Lee, S. J. Camargo, M. K. Tippett, P. Kelly, T. Amdur, and R. Drinka, 2026: <a href="https://doi.org/10.1029/2026GL123424">Future redistribution of North Atlantic tropical cyclone risk in two contrasting CMIP6 scenarios</a>. <i>Geophys. Res. Lett.</i>, <b>53</b>, e2026GL123424.</li>
 
@@ -55,7 +87,7 @@
 
 <li>K. Malloy and M. K. Tippett, 2026: <a href="https://doi.org/10.5194/nhess-26-433-2026">A Global Ensemble Forecast System (GEFS)-based synthetic event set of U.S. tornado outbreaks</a>. <i>Nat. Hazards Earth Syst. Sci.</i>, <b>26</b>, 433–448.</li>
 
-<li>W. Chu, J. L. García-Franco, S. J. Camargo, C.-Y. Lee, M. K. Tippett, and H. Murakami, 2025: <a href="https://doi.org/10.1029/2025MS005361">Evaluation of tropical cyclone characteristics in the SPEAR large ensemble simulations</a>. <i>J. Adv. Model. Earth Syst.</i>, <b>17</b>, e2025MS005361.</li>
+<li data-year="2025">W. Chu, J. L. García-Franco, S. J. Camargo, C.-Y. Lee, M. K. Tippett, and H. Murakami, 2025: <a href="https://doi.org/10.1029/2025MS005361">Evaluation of tropical cyclone characteristics in the SPEAR large ensemble simulations</a>. <i>J. Adv. Model. Earth Syst.</i>, <b>17</b>, e2025MS005361.</li>
 
 <li>A. C. T. Sena, C. M. Patricola-DiRosario, P. J. Klotzbach, S. J. Camargo, C.-Y. Lee, and M. K. Tippett, 2025: <a href="https://doi.org/10.1029/2025GL116968">Multidecadal fluctuations in the observed ENSO-tropical cyclone teleconnection</a>. <i>Geophys. Res. Lett.</i>, <b>52</b>, e2025GL116968.</li>
 
@@ -77,11 +109,11 @@
 
 <li>D. R. Chavas, S. J. Camargo, and M. K. Tippett, 2025: <a href="https://doi.org/10.1175/JCLI-D-24-0186.1">Tropical cyclone genesis potential using a ventilated potential intensity</a>. <i>J. Climate</i>, <b>38</b>, 1667–1689.</li>
 
-<li>M. A. Ehsan, M. L. L’Heureux, M. K. Tippett, A. W. Robertson, and J. Turmelle, 2024: <a href="https://doi.org/10.1038/s41612-024-00845-5">Real-time ENSO forecast skill evaluated over the last two decades, with focus on the onset of ENSO events</a>. <i>npj Climate Atmos. Sci.</i>, <b>7</b>, 301.</li>
+<li data-year="2024">M. A. Ehsan, M. L. L’Heureux, M. K. Tippett, A. W. Robertson, and J. Turmelle, 2024: <a href="https://doi.org/10.1038/s41612-024-00845-5">Real-time ENSO forecast skill evaluated over the last two decades, with focus on the onset of ENSO events</a>. <i>npj Climate Atmos. Sci.</i>, <b>7</b>, 301.</li>
 
 <li>T. DelSole and M. K. Tippett, 2024: <a href="https://doi.org/10.1029/2024MS004230">Tuning Earth system models without integrating to statistical equilibrium</a>. <i>J. Adv. Model. Earth Syst.</i>, <b>16</b>, e2024MS004230.</li>
 
-<li>T. Delsole and M. K. Tippett, 2024: <a href="https://doi.org/10.1142/S0219493724500412">Simple bounds on the most predictable component of a stochastic model</a>. <i>Stoch. Dyn.</i>, <b>24</b>, 2450041.</li>
+<li>T. DelSole and M. K. Tippett, 2024: <a href="https://doi.org/10.1142/S0219493724500412">Simple bounds on the most predictable component of a stochastic model</a>. <i>Stoch. Dyn.</i>, <b>24</b>, 2450041.</li>
 
 <li>M. K. Tippett and E. J. Becker, 2024: <a href="https://doi.org/10.1029/2024GL110703">Trends, skill, and sources of skill in initialized climate forecasts of global mean temperature</a>. <i>Geophys. Res. Lett.</i>, <b>51</b>, e2024GL110703.</li>
 
@@ -101,7 +133,7 @@
 
 <li>T. DelSole and M. K. Tippett, 2024: <a href="https://doi.org/10.5194/ascmo-10-1-2024">Comparison of climate time series – Part 5: Multivariate annual cycles</a>. <i>Adv. Stat. Climatol. Meteor. Oceanogr.</i>, <b>10</b>, 1–27.</li>
 
-<li>K. Malloy, M. K. Tippett, and W. J. Koshak, 2023: <a href="https://doi.org/10.1175/MWR-D-23-0157.1">ENSO and MJO modulation of U.S. cloud-to-ground lightning activity</a>. <i>Mon. Wea. Rev.</i>, <b>151</b>, 3255–3274.</li>
+<li data-year="2023">K. Malloy, M. K. Tippett, and W. J. Koshak, 2023: <a href="https://doi.org/10.1175/MWR-D-23-0157.1">ENSO and MJO modulation of U.S. cloud-to-ground lightning activity</a>. <i>Mon. Wea. Rev.</i>, <b>151</b>, 3255–3274.</li>
 
 <li>J. L. García-Franco, C.-Y. Lee, S. J. Camargo, M. K. Tippett, D. Kim, A. Molod, and Y.-K. Lim, 2023: <a href="https://doi.org/10.1175/WAF-D-23-0029.1">Climatology of tropical cyclone precipitation in the S2S models</a>. <i>Wea. Forecasting</i>, <b>38</b>, 1759–1776.</li>
 
@@ -117,9 +149,9 @@
 
 <li>A. W. Robertson, J. Yuan, M. K. Tippett, R. Cousin, K. Hall, N. Acharya, B. Singh, Á. G. Muñoz, D. Collins, E. LaJoie, and J. Infanti, 2023: <a href="https://doi.org/10.1175/WAF-D-22-0160.1">A multimodel real-time system for global probabilistic subseasonal forecasts of precipitation and temperature</a>. <i>Wea. Forecasting</i>, <b>38</b>, 921–935.</li>
 
-<li>M. K. Tippett, C. Lepore, and M. L. L’Heureux, 2022: <a href="https://doi.org/10.5194/wcd-3-1063-2022">Predictability of a tornado environment index from El Niño–Southern Oscillation (ENSO) and the Arctic Oscillation</a>. <i>Wea. Climate Dyn.</i>, <b>3</b>, 1063–1075.</li>
+<li data-year="2022">M. K. Tippett, C. Lepore, and M. L. L’Heureux, 2022: <a href="https://doi.org/10.5194/wcd-3-1063-2022">Predictability of a tornado environment index from El Niño–Southern Oscillation (ENSO) and the Arctic Oscillation</a>. <i>Wea. Climate Dyn.</i>, <b>3</b>, 1063–1075.</li>
 
-<li>T. DelSole and M. K. Tippett, 2022: <a href="https://doi.org/10.1017/9781108659055"><i>Statistical Methods for Climate Scientists</i></a>. Cambridge University Press, 526 pp., https://doi.org/10.1017/9781108659055.</li>
+<li>T. DelSole and M. K. Tippett, 2022: <a href="https://doi.org/10.1017/9781108659055"><i>Statistical Methods for Climate Scientists</i></a>. Cambridge University Press, 526 pp.</li>
 
 <li>C.-Y. Lee, A. H. Sobel, S. J. Camargo, M. K. Tippett, and Q. Yang, 2022: <a href="https://doi.org/10.1175/JAMC-D-21-0173.1">New York State hurricane hazard: history and future projections</a>. <i>J. Appl. Meteor. Climatol.</i>, <b>61</b>, 613–629.</li>
 
@@ -133,7 +165,7 @@
 
 <li>T. DelSole and M. K. Tippett, 2022: <a href="https://doi.org/10.5194/ascmo-8-97-2022">Comparing climate time series – Part 3: Discriminant analysis</a>. <i>Adv. Stat. Climatol. Meteor. Oceanogr.</i>, <b>8</b>, 97–115.</li>
 
-<li>A. H. Sobel, A. A. Wing, S. J. Camargo, C. M. Patricola-DiRosario, G. A. Vecchi, C.-Y. Lee, and M. K. Tippett, 2021: <a href="https://doi.org/10.1029/2021EF002275">Tropical cyclone frequency</a>. <i>Earth’s Future</i>, <b>9</b>, e2021EF002275.</li>
+<li data-year="2021">A. H. Sobel, A. A. Wing, S. J. Camargo, C. M. Patricola-DiRosario, G. A. Vecchi, C.-Y. Lee, and M. K. Tippett, 2021: <a href="https://doi.org/10.1029/2021EF002275">Tropical cyclone frequency</a>. <i>Earth’s Future</i>, <b>9</b>, e2021EF002275.</li>
 
 <li>C. Lepore, R. Abernathey, N. Henderson, J. T. Allen, and M. K. Tippett, 2021: <a href="https://doi.org/10.1029/2021EF002277">Future global convective environments in CMIP6 models</a>. <i>Earth’s Future</i>, <b>9</b>, e2021EF002277.</li>
 
@@ -149,7 +181,7 @@
 
 <li>J. S. Risbey, D. T. Squire, A. S. Black, T. DelSole, C. Lepore, R. J. Matear, D. P. Monselesan, T. S. Moore, D. Richardson, A. Schepen, M. K. Tippett, and C. R. Tozer, 2021: <a href="https://doi.org/10.1038/s41467-021-23771-z">Standard assessments of climate forecast skill can be misleading</a>. <i>Nat. Commun.</i>, <b>12</b>, 4346.</li>
 
-<li>M. A. Ehsan, M. K. Tippett, A. W. Robertson, M. Almazroui, M. Ismail, T. Dinku, N. Acharya, A. Siebert, J. S. Ahmed, and A. Teshome, 2021: <a href="https://doi.org/10.1007/s00382-021-05855-0">Seasonal predictability of Ethiopian Kiremt rainfall and forecast skill of ECMWF's SEAS5 model</a>. <i>Climate Dyn.</i>, <b>57</b>, 3075–3091.</li>
+<li>M. A. Ehsan, M. K. Tippett, A. W. Robertson, M. Almazroui, M. Ismail, T. Dinku, N. Acharya, A. Siebert, J. S. Ahmed, and A. Teshome, 2021: <a href="https://doi.org/10.1007/s00382-021-05855-0">Seasonal predictability of Ethiopian Kiremt rainfall and forecast skill of ECMWF’s SEAS5 model</a>. <i>Climate Dyn.</i>, <b>57</b>, 3075–3091.</li>
 
 <li>M. Almazroui, M. Ashfaq, M. N. Islam, I. U. Rashid, S. Kamil, M. A. Abid, E. O’Brien, M. Ismail, M. S. Reboita, A. A. Sörensson, P. A. Arias, L. M. Alves, M. K. Tippett, S. Saeed, R. Haarsma, F. J. Doblas-Reyes, F. Saeed, F. Kucharski, I. Nadeem, Y. Silva-Vidal, J. A. Rivera, M. A. Ehsan, D. Martínez-Castro, Á. G. Muñoz, M. A. Ali, E. Coppola, and M. B. Sylla, 2021: <a href="https://doi.org/10.1007/s41748-021-00233-6">Assessment of CMIP6 performance and projected temperature and precipitation changes over South America</a>. <i>Earth Syst. Environ.</i>, <b>5</b>, 155–183.</li>
 
@@ -161,7 +193,7 @@
 
 <li>E. Koch, J. Koh, A. C. Davison, C. Lepore, and M. K. Tippett, 2021: <a href="https://doi.org/10.1175/JCLI-D-19-0826.1">Trends in the extremes of environments associated with severe US thunderstorms</a>. <i>J. Climate</i>, <b>34</b>, 1259–1272.</li>
 
-<li>T. DelSole and M. K. Tippett, 2020: <a href="https://doi.org/10.5194/ascmo-6-159-2020">Comparing climate time series – Part 1: Univariate test</a>. <i>Adv. Stat. Climatol. Meteor. Oceanogr.</i>, <b>6</b>, 159–175.</li>
+<li data-year="2020">T. DelSole and M. K. Tippett, 2020: <a href="https://doi.org/10.5194/ascmo-6-159-2020">Comparing climate time series – Part 1: Univariate test</a>. <i>Adv. Stat. Climatol. Meteor. Oceanogr.</i>, <b>6</b>, 159–175.</li>
 
 <li>L. Trenary, T. DelSole, and M. K. Tippett, 2020: <a href="https://doi.org/10.1029/2020GL088060">Comparing methods of uncertainty estimation in optimal fingerprinting</a>. <i>Geophys. Res. Lett.</i>, <b>47</b>, e2020GL088060.</li>
 
@@ -193,7 +225,7 @@
 
 <li>M. Bieli, A. H. Sobel, S. J. Camargo, and M. K. Tippett, 2020: <a href="https://doi.org/10.1175/WAF-D-19-0045.1">A statistical model to predict the extratropical transition of tropical cyclones</a>. <i>Wea. Forecasting</i>, <b>35</b>, 451–466.</li>
 
-<li>N. Vigaud, M. K. Tippett, and A. W. Robertson, 2019: <a href="https://doi.org/10.1029/2019JD030747">Deterministic skill of subseasonal precipitation forecasts for the East Africa-West Asia sector from September to May</a>. <i>J. Geophys. Res. Atmos.</i>, <b>124</b>, 11887–11896.</li>
+<li data-year="2019">N. Vigaud, M. K. Tippett, and A. W. Robertson, 2019: <a href="https://doi.org/10.1029/2019JD030747">Deterministic skill of subseasonal precipitation forecasts for the East Africa-West Asia sector from September to May</a>. <i>J. Geophys. Res. Atmos.</i>, <b>124</b>, 11887–11896.</li>
 
 <li>N. Vigaud, M. K. Tippett, J. Yuan, A. W. Robertson, and N. Acharya, 2019: <a href="https://doi.org/10.1175/WAF-D-19-0117.1">Probabilistic skill of subseasonal surface temperature forecasts over North America</a>. <i>Wea. Forecasting</i>, <b>34</b>, 1789–1806.</li>
 
@@ -211,7 +243,7 @@
 
 <li>F. Vitart, C. Cunningham, M. DeFlorio, E. Dutra, L. Ferranti, B. Golding, D. Hudson, C. Jones, C. Lavaysse, J. Robbins, and M. K. Tippett, 2019: <a href="https://doi.org/10.1016/B978-0-12-811714-9.00017-6">Sub-seasonal to seasonal prediction of weather extremes</a>. <i>Sub-Seasonal to Seasonal Prediction</i>, A. W. Robertson and F. Vitart, Eds., Elsevier, 365–386.</li>
 
-<li>M. K. Tippett, 2019: <a href="https://doi.org/10.1029/2018JD029345">Comment on "On the relationship between probabilistic and deterministic skills in dynamical seasonal climate prediction"</a>. <i>J. Geophys. Res. Atmos.</i>, <b>124</b>, 3979–3981.</li>
+<li>M. K. Tippett, 2019: <a href="https://doi.org/10.1029/2018JD029345">Comment on “On the relationship between probabilistic and deterministic skills in dynamical seasonal climate prediction”</a>. <i>J. Geophys. Res. Atmos.</i>, <b>124</b>, 3979–3981.</li>
 
 <li>M. L. L’Heureux, M. K. Tippett, K. Takahashi, A. G. Barnston, E. J. Becker, G. D. Bell, T. E. Di Liberto, J. Gottschalck, M. S. Halpert, Z.-Z. Hu, N. C. Johnson, Y. Xue, and W. Wang, 2019: <a href="https://doi.org/10.1175/WAF-D-18-0126.1">Strength outlooks for the El Niño–Southern Oscillation</a>. <i>Wea. Forecasting</i>, <b>34</b>, 165–175.</li>
 
@@ -223,7 +255,7 @@
 
 <li>A. G. Barnston, M. K. Tippett, M. Ranganathan, and M. L. L’Heureux, 2019: <a href="https://doi.org/10.1007/s00382-017-3603-3">Deterministic skill of ENSO predictions from the North American Multimodel Ensemble</a>. <i>Climate Dyn.</i>, <b>53</b>, 7215–7234.</li>
 
-<li>M. K. Tippett, 2018: <a href="https://doi.org/10.1038/s41612-018-0057-1">Extreme weather and climate</a>. <i>npj Climate Atmos. Sci.</i>, <b>1</b>, 45.</li>
+<li data-year="2018">M. K. Tippett, 2018: <a href="https://doi.org/10.1038/s41612-018-0057-1">Extreme weather and climate</a>. <i>npj Climate Atmos. Sci.</i>, <b>1</b>, 45.</li>
 
 <li>M. K. Tippett and W. J. Koshak, 2018: <a href="https://doi.org/10.1029/2018GL079750">A baseline for the predictability of U.S. cloud-to-ground lightning</a>. <i>Geophys. Res. Lett.</i>, <b>45</b>, 10719–10728.</li>
 
@@ -241,11 +273,6 @@
 
 <li>C.-Y. Lee, S. J. Camargo, F. Vitart, A. H. Sobel, and M. K. Tippett, 2018: <a href="https://doi.org/10.1175/WAF-D-17-0165.1">Sub-seasonal tropical cyclone genesis prediction and MJO in the S2S dataset</a>. <i>Wea. Forecasting</i>, <b>33</b>, 967–988.</li>
 
-    <!--
-  <li> X. Yan, T. DelSole, and M. K. Tippett. Climate detection with space-only fingerprints. <i>J. Climate</i>, 2017. Submitted. </li>
-  <li> X. Yan, T. DelSole, and M. K. Tippett. Does land precipitation data improve detectability of aerosol cooling? <i>J. Climate</i>, 2017. Submitted.</li>
-  -->
-
 <li>L. Trenary, T. DelSole, M. K. Tippett, and K. Pegion, 2018: <a href="https://doi.org/10.1002/2017MS001204">Monthly ENSO forecast skill and lagged ensemble size</a>. <i>J. Adv. Model. Earth Syst.</i>, <b>10</b>, 1074–1086.</li>
 
 <li>M. K. Tippett, L. Trenary, T. DelSole, K. Pegion, and M. L. L’Heureux, 2018: <a href="https://doi.org/10.1175/JAMC-D-17-0299.1">Sources of bias in the monthly CFSv2 forecast climatology</a>. <i>J. Appl. Meteor. Climatol.</i>, <b>57</b>, 1111–1122.</li>
@@ -254,19 +281,19 @@
 
 <li>C.-Y. Lee, M. K. Tippett, A. H. Sobel, and S. J. Camargo, 2018: <a href="https://doi.org/10.1002/2017MS001186">An environmentally forced tropical cyclone hazard model</a>. <i>J. Adv. Model. Earth Syst.</i>, <b>10</b>, 223–241.</li>
 
-<li>T. DelSole, L. Trenary, and M. K. Tippett, 2017: <a href="https://doi.org/10.1002/2017MS001128">The weighted-average lagged ensemble</a>. <i>J. Adv. Model. Earth Syst.</i>, <b>9</b>, 2739–2752.</li>
+<li data-year="2017">T. DelSole, L. Trenary, and M. K. Tippett, 2017: <a href="https://doi.org/10.1002/2017MS001128">The weighted-average lagged ensemble</a>. <i>J. Adv. Model. Earth Syst.</i>, <b>9</b>, 2739–2752.</li>
 
 <li>M. L. L’Heureux, M. K. Tippett, A. Kumar, A. H. Butler, L. M. Ciasto, Q. Ding, K. J. Harnos, and N. C. Johnson, 2017: <a href="https://doi.org/10.1002/2017GL074854">Strong relations between ENSO and the Arctic Oscillation in the North American Multimodel Ensemble</a>. <i>Geophys. Res. Lett.</i>, <b>44</b>, 11654–11662.</li>
 
 <li>N. Vigaud, A. W. Robertson, M. K. Tippett, and N. Acharya, 2017: <a href="https://doi.org/10.3389/fenvs.2017.00067">Subseasonal predictability of boreal summer monsoon rainfall from ensemble forecasts</a>. <i>Front. Environ. Sci.</i>, <b>5</b>, 67.</li>
 
-<li>S. Wang, A. Anichowski, M. K. Tippett, and A. H. Sobel, 2017: <a href="https://doi.org/10.1002/2017GL075052">Seasonal noise vs. subseasonal signal: forecasts of California precipitation during the unusual winters of 2015-16 and 2016-17</a>. <i>Geophys. Res. Lett.</i>, <b>44</b>, 9513–9520.</li>
+<li>S. Wang, A. Anichowski, M. K. Tippett, and A. H. Sobel, 2017: <a href="https://doi.org/10.1002/2017GL075052">Seasonal noise vs. subseasonal signal: forecasts of California precipitation during the unusual winters of 2015–16 and 2016–17</a>. <i>Geophys. Res. Lett.</i>, <b>44</b>, 9513–9520.</li>
 
 <li>D. Shawki, R. D. Field, M. K. Tippett, B. H. Saharjo, I. Albar, D. Atmoko, and A. Voulgarakis, 2017: <a href="https://doi.org/10.1002/2017GL073660">Long-lead prediction of the 2015 fire and haze episode in Indonesia</a>. <i>Geophys. Res. Lett.</i>, <b>44</b>, 9996–10005.</li>
 
 <li>J. T. Allen, M. K. Tippett, Y. Kaheil, A. H. Sobel, C. Lepore, S. Nong, and A. Muehlbauer, 2017: <a href="https://doi.org/10.1175/MWR-D-17-0119.1">An extreme value model for U.S. hail size</a>. <i>Mon. Wea. Rev.</i>, <b>145</b>, 4501–4519.</li>
 
-<li>C. Lepore, M. K. Tippett, and J. T. Allen, 2017: <a href="https://doi.org/10.1002/2017GL074781">ENSO-based probabilistic forecasts of March-May U.S. tornado and hail activity</a>. <i>Geophys. Res. Lett.</i>, <b>44</b>, 9093–9101.</li>
+<li>C. Lepore, M. K. Tippett, and J. T. Allen, 2017: <a href="https://doi.org/10.1002/2017GL074781">ENSO-based probabilistic forecasts of March–May U.S. tornado and hail activity</a>. <i>Geophys. Res. Lett.</i>, <b>44</b>, 9093–9101.</li>
 
 <li>M. Almazroui, O. Tayeb, A. S. Mashat, A. Yousef, Y. A. Al-Turki, M. A. Abid, A. O. Bafail, M. A. Ehsan, A. Zahed, M. A. Rahman, A. M. Mohorji, I.-S. Kang, A. Noaman, M. Omar, A. M. Al-roqi, K. Ammar, A. S. Al-Ghamdi, M. A. A. Hussein, I. Katib, E. O’Brien, N. R. Aljohani, M. N. Islam, A. Alsaedi, Y.-M. Yang, A. K. Alkhalaf, M. Ismail, A. Mashat, F. Kucharski, M. Assiri, S. Ibrahim, M. K. Tippett, I. U. Rashid, S. Kamil, A. Alahmadi, R. M. Atif, M. A. Bajunaid, and A. S. Hantoush, 2017: <a href="https://doi.org/10.1007/s41748-017-0009-7">Saudi-KAU coupled global climate model: Description and performance</a>. <i>Earth Syst. Environ.</i>, <b>1</b>, 7.</li>
 
@@ -278,17 +305,17 @@
 
 <li>M. A. Ehsan, M. Almazroui, A. Yousef, O. Enda, M. K. Tippett, F. Kucharski, and A. A. Alkhalaf, 2017: <a href="https://doi.org/10.1002/joc.5108">Sensitivity of AGCM simulated regional summer precipitation to different convective parameterizations</a>. <i>Int. J. Climatol.</i>, <b>37</b>, 4594–4609.</li>
 
-<li>T. DelSole, L. Trenary, M. K. Tippett, and K. Pegion, 2017: <a href="https://doi.org/10.1175/JCLI-D-16-0567.1">Predictability of week 3-4 average temperature and precipitation over the contiguous United States</a>. <i>J. Climate</i>, <b>30</b>, 3499–3512.</li>
+<li>T. DelSole, L. Trenary, M. K. Tippett, and K. Pegion, 2017: <a href="https://doi.org/10.1175/JCLI-D-16-0567.1">Predictability of week 3–4 average temperature and precipitation over the contiguous United States</a>. <i>J. Climate</i>, <b>30</b>, 3499–3512.</li>
 
 <li>L. Trenary, T. DelSole, M. K. Tippett, and K. Pegion, 2017: <a href="https://doi.org/10.1002/2016MS000838">A new method for determining the optimal lagged ensemble</a>. <i>J. Adv. Model. Earth Syst.</i>, <b>9</b>, 291–306.</li>
 
 <li>T. Hall and M. K. Tippett, 2017: <a href="https://doi.org/10.1175/JAMC-D-16-0194.1">Pacific hurricane landfalls on Mexico and SST</a>. <i>J. Appl. Meteor. Climatol.</i>, <b>56</b>, 667–676.</li>
 
-<li>M. L. L’Heureux, M. K. Tippett, and A. G. Barnston, 2017: <a href="https://doi.org/10.1175/JCLI-D-16-0080.1">Reply to "Comment on 'Characterizing ENSO coupled variability and its impact on North American seasonal precipitation and temperature"'</a>. <i>J. Climate</i>, <b>30</b>, 437–441.</li>
+<li>M. L. L’Heureux, M. K. Tippett, and A. G. Barnston, 2017: <a href="https://doi.org/10.1175/JCLI-D-16-0080.1">Reply to “Comment on ‘Characterizing ENSO coupled variability and its impact on North American seasonal precipitation and temperature’”</a>. <i>J. Climate</i>, <b>30</b>, 437–441.</li>
 
 <li>M. A. Ehsan, M. K. Tippett, M. Almazroui, M. Ismail, A. Yousef, F. Kucharski, M. Omar, M. Hussein, and A. A. Alkhalaf, 2017: <a href="https://doi.org/10.1007/s00382-016-3267-4">Skill and predictability in multimodel ensemble forecasts for northern hemisphere regions with dominant winter precipitation</a>. <i>Climate Dyn.</i>, <b>48</b>, 3309–3324.</li>
 
-<li>L. Trenary, T. DelSole, M. K. Tippett, and B. Doty, 2016: <a href="https://doi.org/10.1175/BAMS-D-16-0156.1">Extreme eastern US winter of 2015 not symptomatic of climate change</a>. <i>Bull. Amer. Meteor. Soc.</i>, <b>97</b>, S31–S35.</li>
+<li data-year="2016">L. Trenary, T. DelSole, M. K. Tippett, and B. Doty, 2016: <a href="https://doi.org/10.1175/BAMS-D-16-0156.1">Extreme eastern US winter of 2015 not symptomatic of climate change</a>. <i>Bull. Amer. Meteor. Soc.</i>, <b>97</b>, S31–S35.</li>
 
 <li>M. K. Tippett, C. Lepore, and J. E. Cohen, 2016: <a href="https://doi.org/10.1126/science.aah7393">More tornadoes in the most extreme U.S. tornado outbreaks</a>. <i>Science</i>, <b>354</b>, 1419–1423.</li>
 
@@ -310,15 +337,15 @@
 
 <li>C. Lepore, J. T. Allen, and M. K. Tippett, 2016: <a href="https://doi.org/10.1175/JCLI-D-15-0331.1">Relationships between hourly rainfall intensity and atmospheric variables over the contiguous United States</a>. <i>J. Climate</i>, <b>29</b>, 3181–3197.</li>
 
-<li>M. K. Tippett and J. E. Cohen, 2016: <a href="https://doi.org/10.1038/ncomms10668">Tornado outbreak variability follows Taylor's power law of fluctuation scaling and increases dramatically with severity</a>. <i>Nat. Commun.</i>, <b>7</b>, 10668.</li>
+<li>M. K. Tippett and J. E. Cohen, 2016: <a href="https://doi.org/10.1038/ncomms10668">Tornado outbreak variability follows Taylor’s power law of fluctuation scaling and increases dramatically with severity</a>. <i>Nat. Commun.</i>, <b>7</b>, 10668.</li>
 
 <li>C.-Y. Lee, M. K. Tippett, A. H. Sobel, and S. J. Camargo, 2016: <a href="https://doi.org/10.1038/ncomms10625">Rapid intensification and the bimodal distribution of tropical cyclone intensity</a>. <i>Nat. Commun.</i>, <b>7</b>, 10625.</li>
 
 <li>T. DelSole and M. K. Tippett, 2016: <a href="https://doi.org/10.1175/MWR-D-15-0218.1">Forecast comparison based on random walks</a>. <i>Mon. Wea. Rev.</i>, <b>144</b>, 615–626.</li>
 
-<li>J. T. Allen, M. K. Tippett, and A. H. Sobel, 2015: <a href="https://doi.org/10.1038/ngeo2385">Influence of the El Niño/Southern Oscillation on tornado and hail frequency in the United States</a>. <i>Nat. Geosci.</i>, <b>8</b>, 278–283.</li>
+<li data-year="2015">J. T. Allen, M. K. Tippett, and A. H. Sobel, 2015: <a href="https://doi.org/10.1038/ngeo2385">Influence of the El Niño/Southern Oscillation on tornado and hail frequency in the United States</a>. <i>Nat. Geosci.</i>, <b>8</b>, 278–283.</li>
 
-<li>J. T. Allen and M. K. Tippett, 2015: <a href="https://doi.org/10.55599/ejssm.v10i3.60">The characteristics of United States hail reports: 1955-2014</a>. <i>Electron. J. Severe Storms Meteor.</i>, <b>10</b>, 1–31.</li>
+<li>J. T. Allen and M. K. Tippett, 2015: <a href="https://doi.org/10.55599/ejssm.v10i3.60">The characteristics of United States hail reports: 1955–2014</a>. <i>Electron. J. Severe Storms Meteor.</i>, <b>10</b>, 1–31.</li>
 
 <li>L. Trenary, T. DelSole, B. Doty, and M. K. Tippett, 2015: <a href="https://doi.org/10.1175/BAMS-D-15-00138.1">Was the cold eastern US winter of 2014 due to increased variability?</a> <i>Bull. Amer. Meteor. Soc.</i>, <b>96</b>, S15–S19.</li>
 
@@ -326,7 +353,7 @@
 
 <li>A. G. Barnston, M. K. Tippett, H. M. van den Dool, and D. A. Unger, 2015: <a href="https://doi.org/10.1175/JAMC-D-14-0188.1">Toward an improved multi-model ENSO prediction</a>. <i>J. Appl. Meteor. Climatol.</i>, <b>54</b>, 1579–1595.</li>
 
-<li>A. G. Barnston, N. Vigaud, L. N. Long, M. K. Tippett, and J.-K. E. Schemm, 2015: <a href="https://doi.org/10.1175/MWR-D-15-0127.1">Atlantic tropical cyclone activity in response to the MJO in NOAA's CFS model</a>. <i>Mon. Wea. Rev.</i>, <b>143</b>, 4905–4927.</li>
+<li>A. G. Barnston, N. Vigaud, L. N. Long, M. K. Tippett, and J.-K. E. Schemm, 2015: <a href="https://doi.org/10.1175/MWR-D-15-0127.1">Atlantic tropical cyclone activity in response to the MJO in NOAA’s CFS model</a>. <i>Mon. Wea. Rev.</i>, <b>143</b>, 4905–4927.</li>
 
 <li>T. DelSole, C. Monteleoni, S. McQuade, M. K. Tippett, K. Pegion, and J. Shukla, 2015: <a href="https://www2.cisl.ucar.edu/sites/default/files/13-%20DelSole.pdf">Tracking seasonal prediction models</a>. <i>Machine Learning and Data Mining Approaches to Climate Science: Proceedings of the 5th International Workshop on Climate Informatics</i> (reviewed).</li>
 
@@ -346,7 +373,7 @@
 
 <li>T. DelSole, M. K. Tippett, and L. Jia, 2015: <a href="https://doi.org/10.1142/9789814579933_0014">Multi-year prediction and predictability</a>. <i>Climate Change: Multidecadal and Beyond</i>, C.-P. Chang, M. Ghil, M. Latif, and J. M. Wallace, Eds., World Scientific, World Scientific Series on Asia-Pacific Weather and Climate, Vol. 6, 219–233.</li>
 
-<li>A. G. Barnston and M. K. Tippett, 2014: <a href="https://doi.org/10.1186/2194-6434-1-20">Climate information, outlooks, and understanding—where does the IRI stand?</a> <i>Earth Perspect.</i>, <b>1</b>, 20.</li>
+<li data-year="2014">A. G. Barnston and M. K. Tippett, 2014: <a href="https://doi.org/10.1186/2194-6434-1-20">Climate information, outlooks, and understanding—where does the IRI stand?</a> <i>Earth Perspect.</i>, <b>1</b>, 20.</li>
 
 <li>S. J. Camargo, M. K. Tippett, A. H. Sobel, G. A. Vecchi, and M. Zhao, 2014: <a href="https://doi.org/10.1175/JCLI-D-13-00505.1">Testing the performance of tropical cyclone genesis indices in future climates using the HIRAM model</a>. <i>J. Climate</i>, <b>27</b>, 9171–9196.</li>
 
@@ -364,7 +391,7 @@
 
 <li>M. K. Tippett, A. H. Sobel, S. J. Camargo, and J. T. Allen, 2014: <a href="https://doi.org/10.1175/JCLI-D-13-00345.1">An empirical relation between U.S. tornado activity and monthly environmental parameters</a>. <i>J. Climate</i>, <b>27</b>, 2983–2999.</li>
 
-<li>A. G. Barnston and M. K. Tippett, 2013: <a href="https://doi.org/10.1007/s00382-013-1845-2">Predictions of Nino3.4 SST in CFSv1 and CFSv2: A diagnostic comparison</a>. <i>Climate Dyn.</i>, <b>41</b>, 1615–1633.</li>
+<li data-year="2013">A. G. Barnston and M. K. Tippett, 2013: <a href="https://doi.org/10.1007/s00382-013-1845-2">Predictions of Nino3.4 SST in CFSv1 and CFSv2: A diagnostic comparison</a>. <i>Climate Dyn.</i>, <b>41</b>, 1615–1633.</li>
 
 <li>T. DelSole, L. Jia, and M. K. Tippett, 2013: <a href="https://doi.org/10.1002/grl.50185">Decadal prediction of observed and simulated sea surface temperatures</a>. <i>Geophys. Res. Lett.</i>, <b>40</b>, 2773–2778.</li>
 
@@ -378,7 +405,7 @@
 
 <li>P. Sinha, U. C. Mohanty, S. C. Kar, S. K. Dash, A. W. Robertson, and M. K. Tippett, 2013: <a href="https://doi.org/10.1002/joc.3536">Seasonal prediction of the Indian summer monsoon rainfall using canonical correlation analysis of the NCMRWF global model products</a>. <i>Int. J. Climatol.</i>, <b>33</b>, 1601–1614.</li>
 
-<li>A. G. Barnston, M. K. Tippett, M. L. L’Heureux, S. Li, and D. G. DeWitt, 2012: <a href="https://doi.org/10.1175/BAMS-D-11-00111.1">Skill of real-time seasonal ENSO model predictions during 2002-2011. Is our capability increasing?</a> <i>Bull. Amer. Meteor. Soc.</i>, <b>93</b>, 631–651.</li>
+<li data-year="2012">A. G. Barnston, M. K. Tippett, M. L. L’Heureux, S. Li, and D. G. DeWitt, 2012: <a href="https://doi.org/10.1175/BAMS-D-11-00111.1">Skill of real-time seasonal ENSO model predictions during 2002–2011. Is our capability increasing?</a> <i>Bull. Amer. Meteor. Soc.</i>, <b>93</b>, 631–651.</li>
 
 <li>M. A. Kulkarni, N. Acharya, S. C. Kar, U. C. Mohanty, M. K. Tippett, A. W. Robertson, J.-J. Luo, and T. Yamagata, 2012: <a href="https://doi.org/10.1007/s00704-011-0493-x">Probabilistic prediction of Indian summer monsoon rainfall using global climate models</a>. <i>Theor. Appl. Climatol.</i>, <b>107</b>, 441–450.</li>
 
@@ -392,15 +419,15 @@
 
 <li>M. K. Tippett, A. H. Sobel, and S. J. Camargo, 2012: <a href="https://doi.org/10.1029/2011GL050368">Association of U.S. tornado occurrence with monthly environmental parameters</a>. <i>Geophys. Res. Lett.</i>, <b>39</b>, 2011GL050368.</li>
 
-<li>T. DelSole, M. K. Tippett, and J. Shukla, 2011: <a href="https://doi.org/10.1175/2010JCLI3659.1">A significant component of unforced multidecadal variability in the recent acceleration of global warming</a>. <i>J. Climate</i>, <b>24</b>, 909–926.</li>
+<li data-year="2011">T. DelSole, M. K. Tippett, and J. Shukla, 2011: <a href="https://doi.org/10.1175/2010JCLI3659.1">A significant component of unforced multidecadal variability in the recent acceleration of global warming</a>. <i>J. Climate</i>, <b>24</b>, 909–926.</li>
 
-<li>S. J. Mason, M. K. Tippett, A. P. Weigel, L. Goddard, and B. Rajaratnam, 2011: <a href="https://doi.org/10.1175/2011MWR3659.1">Reply to "Comment on 'Conditional exceedance probabilities"'</a>. <i>Mon. Wea. Rev.</i>, <b>139</b>, 3325–3327.</li>
+<li>S. J. Mason, M. K. Tippett, A. P. Weigel, L. Goddard, and B. Rajaratnam, 2011: <a href="https://doi.org/10.1175/2011MWR3659.1">Reply to “Comment on ‘Conditional exceedance probabilities’”</a>. <i>Mon. Wea. Rev.</i>, <b>139</b>, 3325–3327.</li>
 
 <li>M. K. Tippett, S. J. Camargo, and A. H. Sobel, 2011: <a href="https://doi.org/10.1175/2010JCLI3811.1">A Poisson regression index for tropical cyclone genesis and the role of large-scale vorticity in genesis</a>. <i>J. Climate</i>, <b>24</b>, 2335–2357.</li>
 
-<li>M. K. Tippett, A. G. Barnston, and T. DelSole, 2010: <a href="https://doi.org/10.1175/2009MWR3214.1">Comment on "Finite samples and uncertainty estimates for skill measures for seasonal prediction"</a>. <i>Mon. Wea. Rev.</i>, <b>138</b>, 1487–1493.</li>
+<li data-year="2010">M. K. Tippett, A. G. Barnston, and T. DelSole, 2010: <a href="https://doi.org/10.1175/2009MWR3214.1">Comment on “Finite samples and uncertainty estimates for skill measures for seasonal prediction”</a>. <i>Mon. Wea. Rev.</i>, <b>138</b>, 1487–1493.</li>
 
-<li>T. DelSole and M. K. Tippett, 2009: <a href="https://doi.org/10.1175/2008JAS2868.1">Average predictability time: Part I. Theory</a>. <i>J. Atmos. Sci.</i>, <b>66</b>, 1172–1187.</li>
+<li data-year="2009">T. DelSole and M. K. Tippett, 2009: <a href="https://doi.org/10.1175/2008JAS2868.1">Average predictability time: Part I. Theory</a>. <i>J. Atmos. Sci.</i>, <b>66</b>, 1172–1187.</li>
 
 <li>T. DelSole and M. K. Tippett, 2009: <a href="https://doi.org/10.1175/2008JAS2869.1">Average predictability time: Part II. Seamless diagnoses of predictability on multiple time scales</a>. <i>J. Atmos. Sci.</i>, <b>66</b>, 1188–1204.</li>
 
@@ -408,17 +435,17 @@
 
 <li>L. Zhang, P. Chang, and M. K. Tippett, 2009: <a href="https://doi.org/10.1175/2008JCLI2474.1">Linking the Pacific Meridional Mode to ENSO: Utilization of a noise filter</a>. <i>J. Climate</i>, <b>22</b>, 905–922.</li>
 
-<li>M. A. Barlow and M. K. Tippett, 2008: <a href="https://doi.org/10.1175/2008JHM976.1">Variability and predictability of Central Asia river flows: Antecedent winter precipitation and large-scale teleconnections</a>. <i>J. Hydrometeor.</i>, <b>9</b>, 1334–1349.</li>
+<li data-year="2008">M. A. Barlow and M. K. Tippett, 2008: <a href="https://doi.org/10.1175/2008JHM976.1">Variability and predictability of Central Asia river flows: Antecedent winter precipitation and large-scale teleconnections</a>. <i>J. Hydrometeor.</i>, <b>9</b>, 1334–1349.</li>
 
 <li>T. DelSole and M. K. Tippett, 2008: <a href="https://doi.org/10.1175/2007JAS2401.1">Predictable components and singular vectors</a>. <i>J. Atmos. Sci.</i>, <b>65</b>, 1666–1678.</li>
 
-<li>M. K. Tippett, 2008: <a href="https://doi.org/10.1175/2008MWR2594.1">Comments on "The discrete Brier and ranked probability skill scores"</a>. <i>Mon. Wea. Rev.</i>, <b>136</b>, 3629–3633.</li>
+<li>M. K. Tippett, 2008: <a href="https://doi.org/10.1175/2008MWR2594.1">Comments on “The discrete Brier and ranked probability skill scores”</a>. <i>Mon. Wea. Rev.</i>, <b>136</b>, 3629–3633.</li>
 
 <li>M. K. Tippett and A. G. Barnston, 2008: <a href="https://doi.org/10.1175/2008MWR2431.1">Skill of multi-model ENSO probability forecasts</a>. <i>Mon. Wea. Rev.</i>, <b>136</b>, 3933–3946.</li>
 
 <li>M. K. Tippett, T. DelSole, S. J. Mason, and A. G. Barnston, 2008: <a href="https://doi.org/10.1175/2008JCLI2150.1">Regression-based methods for finding coupled patterns</a>. <i>J. Climate</i>, <b>21</b>, 4384–4398.</li>
 
-<li>P. Chang, L. Zhang, R. Saravanan, D. J. Vimont, J. C. H. Chiang, L. Ji, H. Seidel, and M. K. Tippett, 2007: <a href="https://doi.org/10.1029/2007GL030302">Pacific meridional mode and El Niño–Southern Oscillation</a>. <i>Geophys. Res. Lett.</i>, <b>34</b>, 2007GL030302.</li>
+<li data-year="2007">P. Chang, L. Zhang, R. Saravanan, D. J. Vimont, J. C. H. Chiang, L. Ji, H. Seidel, and M. K. Tippett, 2007: <a href="https://doi.org/10.1029/2007GL030302">Pacific meridional mode and El Niño–Southern Oscillation</a>. <i>Geophys. Res. Lett.</i>, <b>34</b>, 2007GL030302.</li>
 
 <li>T. DelSole and M. K. Tippett, 2007: <a href="https://doi.org/10.1029/2006RG000202">Predictability: Recent insights from information theory</a>. <i>Rev. Geophys.</i>, <b>45</b>, 2006RG000202.</li>
 
@@ -426,19 +453,19 @@
 
 <li>M. K. Tippett, A. G. Barnston, and A. W. Robertson, 2007: <a href="https://doi.org/10.1175/JCLI4108.1">Estimation of seasonal precipitation tercile-based categorical probabilities from ensembles</a>. <i>J. Climate</i>, <b>20</b>, 2210–2228.</li>
 
-<li>M. K. Tippett, 2006: <a href="https://doi.org/10.1029/2005GL024923">Filtering of GCM simulated Sahel precipitation</a>. <i>Geophys. Res. Lett.</i>, <b>33</b>, 2005GL024923.</li>
+<li data-year="2006">M. K. Tippett, 2006: <a href="https://doi.org/10.1029/2005GL024923">Filtering of GCM simulated Sahel precipitation</a>. <i>Geophys. Res. Lett.</i>, <b>33</b>, 2005GL024923.</li>
 
 <li>M. K. Tippett and A. Giannini, 2006: <a href="https://doi.org/10.1175/JCLI3779.1">Potentially predictable components of African summer rainfall in an SST-forced GCM simulation</a>. <i>J. Climate</i>, <b>19</b>, 3133–3144.</li>
 
-<li>M. K. Tippett, A. G. Barnston, D. G. DeWitt, and R.-H. Zhang, 2005: <a href="https://doi.org/10.1175/JCLI3581.1">Statistical correction of tropical Pacific sea surface temperature forecasts</a>. <i>J. Climate</i>, <b>18</b>, 5141–5162.</li>
+<li data-year="2005">M. K. Tippett, A. G. Barnston, D. G. DeWitt, and R.-H. Zhang, 2005: <a href="https://doi.org/10.1175/JCLI3581.1">Statistical correction of tropical Pacific sea surface temperature forecasts</a>. <i>J. Climate</i>, <b>18</b>, 5141–5162.</li>
 
 <li>M. K. Tippett, L. Goddard, and A. G. Barnston, 2005: <a href="https://doi.org/10.1175/JCLI3371.1">Statistical-dynamical seasonal forecasts of central southwest Asia winter precipitation</a>. <i>J. Climate</i>, <b>18</b>, 1831–1843.</li>
 
-<li>J. W. Hansen, A. Potgieter, and M. K. Tippett, 2004: <a href="https://doi.org/10.1016/j.agrformet.2004.07.005">Using a general circulation model to forecast regional wheat yields in northeast Australia</a>. <i>Agric. For. Meteor.</i>, <b>127</b>, 77–92.</li>
+<li data-year="2004">J. W. Hansen, A. Potgieter, and M. K. Tippett, 2004: <a href="https://doi.org/10.1016/j.agrformet.2004.07.005">Using a general circulation model to forecast regional wheat yields in northeast Australia</a>. <i>Agric. For. Meteor.</i>, <b>127</b>, 77–92.</li>
 
 <li>M. K. Tippett, R. Kleeman, and Y. Tang, 2004: <a href="https://doi.org/10.1029/2004GL021575">Measuring the potential utility of seasonal climate predictions</a>. <i>Geophys. Res. Lett.</i>, <b>31</b>, 2004GL021575.</li>
 
-<li>C. H. Bishop, C. A. Reynolds, and M. K. Tippett, 2003: <a href="https://doi.org/10.1175/1520-0469(2003)060&lt;1471:OOTFGO&gt;2.0.CO;2">Optimization of the fixed global observing network in a simple model</a>. <i>J. Atmos. Sci.</i>, <b>60</b>, 1471–1489.</li>
+<li data-year="2003">C. H. Bishop, C. A. Reynolds, and M. K. Tippett, 2003: <a href="https://doi.org/10.1175/1520-0469(2003)060&lt;1471:OOTFGO&gt;2.0.CO;2">Optimization of the fixed global observing network in a simple model</a>. <i>J. Atmos. Sci.</i>, <b>60</b>, 1471–1489.</li>
 
 <li>M. K. Tippett, J. L. Anderson, C. H. Bishop, T. M. Hamill, and J. S. Whitaker, 2003: <a href="https://doi.org/10.1175/1520-0493(2003)131&lt;1485:ESRF&gt;2.0.CO;2">Ensemble square-root filters</a>. <i>Mon. Wea. Rev.</i>, <b>131</b>, 1485–1490.</li>
 
@@ -446,33 +473,33 @@
 
 <li>M. K. Tippett and P. Chang, 2003: <a href="https://doi.org/10.1034/j.1600-0870.2003.00008.x">Some theoretical considerations on predictability of linear stochastic dynamics</a>. <i>Tellus A</i>, <b>55</b>, 148–157.</li>
 
-<li>M. K. Tippett and S. E. Cohn, 2001: <a href="https://doi.org/10.5194/npg-8-331-2001">Adjoints and low-rank covariance representation</a>. <i>Nonlinear Processes Geophys.</i>, <b>8</b>, 331–340.</li>
+<li data-year="2001">M. K. Tippett and S. E. Cohn, 2001: <a href="https://doi.org/10.5194/npg-8-331-2001">Adjoints and low-rank covariance representation</a>. <i>Nonlinear Processes Geophys.</i>, <b>8</b>, 331–340.</li>
 
-<li>S. J. Camargo, M. K. Tippett, and I. L. Caldas, 2000: <a href="https://doi.org/10.1063/1.874134">Nonmodal energetics of electromagnetic drift waves</a>. <i>Phys. Plasmas</i>, <b>7</b>, 2849–2855.</li>
+<li data-year="2000">S. J. Camargo, M. K. Tippett, and I. L. Caldas, 2000: <a href="https://doi.org/10.1063/1.874134">Nonmodal energetics of electromagnetic drift waves</a>. <i>Phys. Plasmas</i>, <b>7</b>, 2849–2855.</li>
 
 <li>M. K. Tippett, S. E. Cohn, R. Todling, and D. Marchesin, 2000: <a href="https://doi.org/10.1137/S0895479899354822">Conditioning of the stable, discrete-time Lyapunov operator</a>. <i>SIAM J. Matrix Anal. Appl.</i>, <b>22</b>, 56–65.</li>
 
 <li>M. K. Tippett, S. E. Cohn, R. Todling, and D. Marchesin, 2000: <a href="https://doi.org/10.3402/tellusa.v52i5.12278">Low-dimensional representation of error covariance</a>. <i>Tellus A</i>, <b>52</b>, 533–553.</li>
 
-<li>M. K. Tippett, 1999: <a href="https://doi.org/10.1034/j.1600-0870.1999.t01-2-00008.x">Transient moist baroclinic instability</a>. <i>Tellus A</i>, <b>51</b>, 273–288.</li>
+<li data-year="1999">M. K. Tippett, 1999: <a href="https://doi.org/10.1034/j.1600-0870.1999.t01-2-00008.x">Transient moist baroclinic instability</a>. <i>Tellus A</i>, <b>51</b>, 273–288.</li>
 
 <li>M. K. Tippett and D. Marchesin, 1999: <a href="https://doi.org/10.1109/9.739145">Bounds for solutions of the discrete algebraic Lyapunov equation</a>. <i>IEEE Trans. Autom. Control</i>, <b>44</b>, 214–218.</li>
 
 <li>M. K. Tippett and D. Marchesin, 1999: <a href="https://doi.org/10.1016/S0005-1098(99)00041-2">Upper bounds for the solution of the discrete algebraic Lyapunov equation</a>. <i>Automatica</i>, <b>35</b>, 1485–1489.</li>
 
-<li>S. J. Camargo, M. K. Tippett, and I. L. Caldas, 1998: <a href="https://doi.org/10.1007/s10582-998-0038-4">Nonmodal linear analysis of drift-wave turbulence models</a>. <i>Czech. J. Phys.</i>, <b>48</b>, 189–194.</li>
+<li data-year="1998">S. J. Camargo, M. K. Tippett, and I. L. Caldas, 1998: <a href="https://doi.org/10.1007/s10582-998-0038-4">Nonmodal linear analysis of drift-wave turbulence models</a>. <i>Czech. J. Phys.</i>, <b>48</b>, 189–194.</li>
 
 <li>S. J. Camargo, M. K. Tippett, and I. L. Caldas, 1998: <a href="https://doi.org/10.1103/PhysRevE.58.3693">Nonmodal energetics of resistive drift waves</a>. <i>Phys. Rev. E</i>, <b>58</b>, 3693–3704.</li>
 
 <li>M. K. Tippett, 1998: <a href="https://doi.org/10.1016/S0005-1098(97)00189-1">Bounds for the solution of the discrete algebraic Lyapunov equation</a>. <i>Automatica</i>, <b>34</b>, 275–277.</li>
 
-<li>M. K. Tippett, S. J. Camargo, and I. L. Caldas, 1998: Modal and nonmodal linear stability of electromagnetic drift waves. <i>Festschrift for Abrahamm Zimmerman</i>, Vol. 2, <i>Topics in Theoretical Physics</i>, Instituto de Física Teórica, São Paulo, Brazil.</li>
+<li>M. K. Tippett, S. J. Camargo, and I. L. Caldas, 1998: Modal and nonmodal linear stability of electromagnetic drift waves. <i>Topics in Theoretical Physics: Festschrift for Abraham H. Zimerman</i>, Vol. 2, H. Aratyn, L. A. Ferreira, and J. F. Gomes, Eds., Instituto de Física Teórica, São Paulo, Brazil, p. 47.</li>
 
-<li>M. K. Tippett, 1996: <a href="https://doi.org/10.1007/BF02238358">Symplectic integration schemes for the ABC flow</a>. <i>Computing</i>, <b>57</b>, 63–75.</li>
+<li data-year="1996">M. K. Tippett, 1996: <a href="https://doi.org/10.1007/BF02238358">Symplectic integration schemes for the ABC flow</a>. <i>Computing</i>, <b>57</b>, 63–75.</li>
 
-<li>M. K. Tippett, 1995: <a href="https://doi.org/10.1017/S0022377800018353">Tokamak transport based on the 13-moment model</a>. <i>J. Plasma Phys.</i>, <b>54</b>, 77–104.</li>
+<li data-year="1995">M. K. Tippett, 1995: <a href="https://doi.org/10.1017/S0022377800018353">Tokamak transport based on the 13-moment model</a>. <i>J. Plasma Phys.</i>, <b>54</b>, 77–104.</li>
 
-<li>M. K. Tippett and R. W. Ziolkowski, 1991: <a href="https://doi.org/10.1063/1.529440">A bidirectional wave transformation of the cold plasma equations</a>. <i>J. Math. Phys.</i>, <b>32</b>, 488–492.</li>
+<li data-year="1991">M. K. Tippett and R. W. Ziolkowski, 1991: <a href="https://doi.org/10.1063/1.529440">A bidirectional wave transformation of the cold plasma equations</a>. <i>J. Math. Phys.</i>, <b>32</b>, 488–492.</li>
 
 <li>G. M. Zaslavsky and M. K. Tippett, 1991: <a href="https://doi.org/10.1103/PhysRevLett.67.3251">Connection between recurrence time statistics and anomalous transport</a>. <i>Phys. Rev. Lett.</i>, <b>67</b>, 3251–3254.</li>
 
